@@ -1,0 +1,7 @@
+horror
+maze
+survival
+top-down
+browser-game
+html5-canvas
+javascript
