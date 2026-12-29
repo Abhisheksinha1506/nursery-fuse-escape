@@ -8,6 +8,9 @@ Horror maze crawler: find the fuses, hide from haunted dolls and get out of the 
 
 **Play it:** https://nursery-fuse-escape.vercel.app
 
+
+![nursery-fuse-escape Architecture](docs/architecture.svg)
+
 ## Features
 
 - Two hand-authored 21×15 tile mazes — the Nursery and the Playroom —
